@@ -1,0 +1,10 @@
+{
+  "du_lieu_v11": "https://www.kaggle.com/datasets/f8kinwd/beats-v11-v9-mo-rong-du-lieu",
+  "test_chung": "https://www.kaggle.com/datasets/f8kinwd/test-chung-input-usc",
+  "ood_train_val": "https://www.kaggle.com/datasets/f8kinwd/ood-train-val-640",
+  "beats": "https://www.kaggle.com/code/f8kinwd/beats-v11",
+  "cnn4": "https://www.kaggle.com/code/boyluong/cnn4-a-nh-n",
+  "rescnn": "https://www.kaggle.com/code/boyluong/rescnn-a-nh-n",
+  "danh_gia": "https://www.kaggle.com/code/f8kinwd/t-ng-h-p-nh-gi",
+  "ung_dung": "https://www.kaggle.com/datasets/f8kinwd/ma-nguon-ung-dung"
+}

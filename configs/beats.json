@@ -1,0 +1,34 @@
+{
+  "name": "BEATs",
+  "architecture": "attention",
+  "checkpoint": "models/beats/best.pt",
+  "checkpoint_sha256": "54cc4a594253b8b68ccb95d2f0c7c67b180abc639fa371b8ea0dd66fb1bdda81",
+  "thresholds": [
+    0.3,
+    0.375,
+    0.425,
+    0.4,
+    0.4,
+    0.875,
+    0.325
+  ],
+  "classes": [
+    "car_horn",
+    "children_playing",
+    "dog_bark",
+    "gun_shot",
+    "jackhammer",
+    "siren",
+    "street_music"
+  ],
+  "max_labels": 3,
+  "train_mix_per_pair": 500,
+  "best_epoch": 12,
+  "probability_threshold": 0.5,
+  "ood_method": "confidence",
+  "ood_enabled": false,
+  "ood_threshold": 1.0,
+  "selected_on": "validation",
+  "legacy_extensions": false,
+  "window_seconds": 4
+}

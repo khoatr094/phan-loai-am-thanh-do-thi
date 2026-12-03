@@ -1,0 +1,29 @@
+{
+  "files": [
+    {
+      "path": "models/beats/best.pt",
+      "bytes": 361751322,
+      "sha256": "54cc4a594253b8b68ccb95d2f0c7c67b180abc639fa371b8ea0dd66fb1bdda81"
+    },
+    {
+      "path": "models/cnn4/best.pt",
+      "bytes": 4941801,
+      "sha256": "917f18e48077d5edbaec27957568429dc6661c4708a39938d29cc2d213ecbdf9"
+    },
+    {
+      "path": "models/rescnn/best.pt",
+      "bytes": 5167577,
+      "sha256": "03f7516be6bbd12345d7328ed86b3507dd5b6852944bfc908a60afc93b69b36d"
+    },
+    {
+      "path": "models/ood/guard.json",
+      "bytes": 922,
+      "sha256": "d2a36618c8793ef35aa743f6508680385461fc476b8fc97a4c1f48febe0df86b"
+    },
+    {
+      "path": "models/ood/guard.npz",
+      "bytes": 18354,
+      "sha256": "4d57a1f14d830f78cfa770c67a6ba1723aa9e951aaad8c459fd13834a48cdbea"
+    }
+  ]
+}

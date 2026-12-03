@@ -1,0 +1,36 @@
+{
+  "application_source": "Bản bàn giao portable CNN4/ResCNN/BEATs",
+  "application_source_modified": false,
+  "notebooks": [
+    {
+      "file": "notebooks/01_beats_v11.ipynb",
+      "original_sha256": "7bc7573c111d1eccd7a3a4fe5259ef9c5bc156a268c62f1c2932341558e13ae4",
+      "outputs_cleared": true
+    },
+    {
+      "file": "notebooks/02_cnn4.ipynb",
+      "original_sha256": "0da647d38c228148f9e205fb3b0a1f9ec9502539e366a033055f83e0747a74cd",
+      "outputs_cleared": true
+    },
+    {
+      "file": "notebooks/03_rescnn.ipynb",
+      "original_sha256": "d7d17d42e3d2035c96f53a92f310eb8407a9bbd3851d76b5c4c4adbd853da1cd",
+      "outputs_cleared": true
+    },
+    {
+      "file": "notebooks/04_danh_gia_chung.ipynb",
+      "original_sha256": "4713a89229e8cc08d8c41f2f9bcabe6598d5160c317e184b1e1bc66b841ad864",
+      "outputs_cleared": true
+    }
+  ],
+  "dependency_versions_recorded": {
+    "torch": "2.7.1+cu118",
+    "gradio": "5.50.0",
+    "librosa": "1.0.1",
+    "numpy": "2.5.4",
+    "pandas": "2.3.3",
+    "matplotlib": "3.11.2",
+    "soundfile": "0.14.0"
+  },
+  "weights_in_git": false
+}
