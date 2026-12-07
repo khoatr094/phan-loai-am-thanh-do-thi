@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: urban-sound-demo
+    runtime: docker
+    plan: 2c-4g
+    healthCheckPath: /
+    envVars:
+      - key: PORT
+        value: "7860"
+      - key: MODEL_BUNDLE_URL
+        sync: false
+      - key: DEMO_USERNAME
+        sync: false
+      - key: DEMO_PASSWORD
+        sync: false
